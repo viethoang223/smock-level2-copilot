@@ -1,0 +1,7 @@
+{
+  "task_id": "RPT-20261129-001",
+  "kind": "weekly_report",
+  "report_file": "outbox/reports/RPT-20261129-001.md",
+  "numbers_source": "data/weekly/bao-cao-ngay.csv; data/weekly/lead-hunter.csv; scripts/weekly_numbers.py",
+  "notes": "Chưa có dữ liệu tuần trước, KPI hoặc chỉ số QI trong các nguồn được cung cấp. CSV lead-hunter chỉ có tiêu đề. Không tổng hợp được số tuần vì lệnh chạy scripts/weekly_numbers.py bị hệ thống từ chối quyền; báo cáo chỉ nêu số ở từng dòng CSV."
+}
