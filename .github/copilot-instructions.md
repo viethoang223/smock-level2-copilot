@@ -17,7 +17,7 @@ Người dùng **không** gõ prompt dài. Khi tin nhắn là một trong các c
 
 | Người dùng gõ | Bạn làm |
 |---|---|
-| `tiếp tục công việc` · `làm tiếp` · `chạy` | **Quy trình hằng ngày**: (1) `git pull`. (2) Với mọi file trong `inbox/` chưa có file cùng tên trong `outbox/` hoặc `done/`: caption → làm theo `.github/prompts/caption.prompt.md`; group → `cham-group.prompt.md`; report → `bao-cao-tuan.prompt.md`. Chép nguyên `image_link`, `sheet_row`, `source_code` từ inbox sang kết quả. (3) `py scripts/validate.py` cho từng file, sửa tới khi hợp lệ. (4) `git add outbox logs` → `git commit -m "outbox <ngày>"` → `git push`. (5) Báo **tối đa 3 dòng**: xong mấy việc, file nào lỗi, còn gì trong inbox. Inbox trống → báo "Inbox trống, không có việc." rồi dừng. |
+| `tiếp tục công việc` · `làm tiếp` · `chạy` | **Quy trình hằng ngày**: (1) `git pull`. (2) Với mọi file trong `inbox/` chưa có file cùng tên trong `outbox/` hoặc `done/`: caption → làm theo `.github/prompts/caption.prompt.md`; group → `cham-group.prompt.md`; friends → `ket-ban.prompt.md`; report → `bao-cao-tuan.prompt.md`. Chép nguyên `image_link`, `sheet_row`, `source_code` từ inbox sang kết quả. (3) `py scripts/validate.py` cho từng file, sửa tới khi hợp lệ. (4) `git add outbox logs` → `git commit -m "outbox <ngày>"` → `git push`. (5) Báo **tối đa 3 dòng**: xong mấy việc, file nào lỗi, còn gì trong inbox. Inbox trống → báo "Inbox trống, không có việc." rồi dừng. |
 | `kiểm tra` | Chỉ `git pull` rồi báo số file inbox chưa làm và lần chạy tự động gần nhất (`logs/`). Không xử lý. |
 | `đặt lịch tự chạy` | Hướng dẫn từng bước tạo Task Scheduler chạy `scripts/run-level2.ps1` lúc 05:30 (người dùng chỉ bấm/nhập). |
 

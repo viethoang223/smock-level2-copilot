@@ -60,7 +60,7 @@ def validate(p: pathlib.Path):
     except Exception as e:
         return [f"không đọc được JSON: {e}"]
     kind = o.get("kind")
-    schema_file = {"caption": "caption", "group": "group", "weekly_report": "report"}.get(kind)
+    schema_file = {"caption": "caption", "group": "group", "weekly_report": "report", "friends": "friend"}.get(kind)
     if not schema_file:
         return [f"kind không hợp lệ: {kind!r}"]
     check(o, json.loads((ROOT / "schemas" / f"{schema_file}.result.schema.json").read_text(encoding="utf8")), "$", errs)
@@ -79,8 +79,15 @@ def validate(p: pathlib.Path):
         for i, c in enumerate(caps):
             if BAIT.search(c): errs.append(f"variants[{i}]: có câu xin like/comment/share/tag")
             if re.search(r"https?://|www\.", c): errs.append(f"variants[{i}]: có link")
-            if "{{MA_BAI}}" not in c: errs.append(f"variants[{i}]: thiếu {{{{MA_BAI}}}} trong lời mời nhắn tin")
+            if o.get("type") != "wall" and "{{MA_BAI}}" not in c: errs.append(f"variants[{i}]: thiếu {{{{MA_BAI}}}} trong lời mời nhắn tin")
         if len(set(caps)) < len(caps): errs.append("các biến thể bị trùng nhau")
+    if kind == "friends":
+        sent = json.loads(inbox.read_text(encoding="utf-8-sig")) if inbox.exists() else None
+        got = [i.get("id") for i in o.get("items", []) if isinstance(i, dict)]
+        if sent and sorted(got) != sorted(c["id"] for c in sent.get("candidates", [])): errs.append("items phải đủ đúng các id trong file inbox")
+        why = "
+".join(str(i.get("reason", "")) for i in o.get("items", []) if isinstance(i, dict))
+        if EMAIL.search(why) or PHONE.search(why): errs.append("reason chứa email / số điện thoại")
     if kind == "group" and o.get("total") is not None:
         s = o.get("scores", {})
         vals = [s.get(k) for k in ("icp", "sell", "active", "engage", "buyer", "geo", "spam")]

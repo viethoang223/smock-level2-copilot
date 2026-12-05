@@ -13,7 +13,7 @@ if (Test-Path $lock) { if ((Get-Item $lock).LastWriteTime -gt (Get-Date).AddHour
 New-Item -ItemType File -Force $lock | Out-Null
 try {
   $ErrorActionPreference = 'Continue'; git pull --rebase --quiet 2>&1 | Out-Null; $ErrorActionPreference = 'Stop'
-  $prompts = @{ captions = '.github/prompts/caption.prompt.md'; groups = '.github/prompts/cham-group.prompt.md'; reports = '.github/prompts/bao-cao-tuan.prompt.md' }
+  $prompts = @{ captions = '.github/prompts/caption.prompt.md'; groups = '.github/prompts/cham-group.prompt.md'; reports = '.github/prompts/bao-cao-tuan.prompt.md'; friends = '.github/prompts/ket-ban.prompt.md' }
   $todo = Get-ChildItem inbox -Recurse -Filter *.json | Where-Object {
     -not (Test-Path (Join-Path $Repo ("outbox\" + $_.Directory.Name + "\" + $_.Name))) -and -not (Test-Path (Join-Path $Repo ("done\" + $_.Name)))
   } | Select-Object -First $MaxTasks
