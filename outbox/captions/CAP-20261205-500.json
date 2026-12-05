@@ -1,0 +1,23 @@
+{
+  "task_id": "CAP-20261205-500",
+  "kind": "caption",
+  "source_code": "K207",
+  "sheet_row": 2,
+  "image_link": "",
+  "type": "wall",
+  "variants": [
+    {
+      "angle": "Ocean-inspired collection details",
+      "caption": "SUN, SEA & ME: A SEASIDE STORY FOR YOUR BOUTIQUE 🌊\n\nBring a little coastal sweetness to your spring and summer assortment with baby rompers and dresses in soft pastel colors, finished with charming ocean-inspired details.\n\n✨ MOQ 15 pcs/style\n✨ Free 2D mock-ups, as many as needed\n✨ Production timing confirmed for each order; we are committed to delivering on schedule\n\nPlanning a seasonal collection? Message us to discuss your boutique’s needs.\n#SunSeaAndMe #Childrenswear #BoutiqueStyle #WholesaleFashion #SpringSummer"
+    },
+    {
+      "angle": "Seasonal boutique assortment",
+      "caption": "A LITTLE SUNSHINE FOR SPRING & SUMMER ☀️\n\nBuild a fresh seasonal edit with the Sun, Sea & Me collection. Pastel baby rompers and dresses, paired with ocean-inspired details, bring a sweet seaside mood to your boutique’s selection.\n\n✨ Wholesale for boutiques and shops\n✨ MOQ 15 pcs/style\n✨ Free 2D mock-ups, as many as needed\n✨ We confirm production timing for your order and are committed to on-time delivery\n\nMessage us to talk through your next seasonal assortment.\n#SunSeaAndMe #BabyClothes #BoutiqueCollection #Childrenswear #SpringStyle"
+    },
+    {
+      "angle": "Custom options for your brand",
+      "caption": "MAKE YOUR NEXT SEASON FEEL LIKE YOURS 🌼\n\nThe Sun, Sea & Me collection pairs soft pastel baby rompers and dresses with charming ocean-inspired details. Explore custom fabrics, colors and designs, plus private-label and logo customization for your brand.\n\n✨ MOQ 15 pcs/style\n✨ Free 2D mock-ups, as many as needed\n✨ Production timing is discussed for each order, with a commitment to deliver on schedule\n\nMessage us to discuss options for your boutique.\n#SunSeaAndMe #PrivateLabel #BoutiqueWear #WholesaleChildrenswear #SummerCollection"
+    }
+  ],
+  "notes": "Đã giữ nguyên task_id, source_code, sheet_row, image_link và type từ inbox. Không có thời gian sản xuất cụ thể trong dữ liệu nên không nêu con số; thời gian được xác nhận theo từng đơn."
+}

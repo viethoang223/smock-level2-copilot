@@ -1,0 +1,23 @@
+{
+  "task_id": "CAP-20261205-505",
+  "kind": "caption",
+  "source_code": "K202",
+  "sheet_row": 2,
+  "image_link": "",
+  "type": "wall",
+  "variants": [
+    {
+      "angle": "From approved design to finished details",
+      "caption": "FROM APPROVED DESIGN TO FINISHED DETAILS\n\nYour smocked collection is taking shape. Our team is working on hand smocking and embroidery from the approved designs, with quality checks along the way. Before shipping, we’ll share final product photos and packing updates so you can follow the progress.\n\n🧵 MOQ 15 pcs/style\n🎨 Free 2D mock-up, with unlimited revisions\n🗓️ Production timing is planned around your order\n📦 We work toward delivery on the agreed schedule\n\nPlanning a boutique collection? Message us to discuss your designs.\n#HandSmocked #HandEmbroidery #Childrenswear #BoutiqueCollection #Wholesale"
+    },
+    {
+      "angle": "Care in the making process",
+      "caption": "HANDWORK IN EVERY STEP\n\nA new batch of smocked outfits is in production. Hand smocking and embroidery are being completed from approved designs, with quality checks as the work progresses. We’ll also share final product photos and packing updates before the order ships.\n\n🪡 MOQ 15 pcs/style\n🎨 Free 2D mock-up, with unlimited revisions\n🗓️ Production timing is discussed for your order\n🚚 We work to deliver on the agreed schedule\n\nHave a design in mind for your shop? Message us to talk through your collection.\n#SmockedClothing #HandEmbroidery #Kidswear #BoutiqueStyle #Wholesale"
+    },
+    {
+      "angle": "Planning a boutique assortment",
+      "caption": "BUILD YOUR NEXT BOUTIQUE COLLECTION\n\nThinking about your next group of smocked outfits? Share your approved designs and our team will work on the hand smocking and embroidery, with quality checks along the way. You’ll receive final product photos and packing updates before shipping.\n\n🧵 MOQ 15 pcs/style\n🎨 Free 2D mock-up, with unlimited revisions\n🗓️ Production timing is planned around the order\n📦 We work toward delivery on the agreed schedule\n\nMessage us to discuss the designs you’re planning for your boutique.\n#BoutiqueCollection #SmockedOutfits #HandSmocking #Childrenswear #Wholesale"
+    }
+  ],
+  "notes": "Đã giữ nguyên mã nguồn, hàng sheet và image_link từ inbox. Thời gian sản xuất không có con số trong dữ liệu nên không nêu số cụ thể; nêu lịch theo đơn và cam kết làm việc để giao theo lịch đã thống nhất theo hướng dẫn prompt."
+}
