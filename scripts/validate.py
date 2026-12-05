@@ -85,8 +85,7 @@ def validate(p: pathlib.Path):
         sent = json.loads(inbox.read_text(encoding="utf-8-sig")) if inbox.exists() else None
         got = [i.get("id") for i in o.get("items", []) if isinstance(i, dict)]
         if sent and sorted(got) != sorted(c["id"] for c in sent.get("candidates", [])): errs.append("items phải đủ đúng các id trong file inbox")
-        why = "
-".join(str(i.get("reason", "")) for i in o.get("items", []) if isinstance(i, dict))
+        why = " | ".join(str(i.get("reason", "")) for i in o.get("items", []) if isinstance(i, dict))
         if EMAIL.search(why) or PHONE.search(why): errs.append("reason chứa email / số điện thoại")
     if kind == "group" and o.get("total") is not None:
         s = o.get("scores", {})
