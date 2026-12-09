@@ -1,0 +1,23 @@
+{
+  "task_id": "CAP-20261209-507",
+  "kind": "caption",
+  "source_code": "K268",
+  "sheet_row": 2,
+  "image_link": "",
+  "type": "wall",
+  "variants": [
+    {
+      "angle": "Thanh lịch tối giản",
+      "caption": "✨ ELEGANCE IN EVERY SIMPLE DETAIL\n\nThis champagne taffeta dress shows how a clean, unembroidered design can still feel special. Its soft shimmer and graceful silhouette make thoughtful simplicity the star.\n\n🎀 Custom manufacturing for boutique collections\n🧵 MOQ 15 pcs/style\n🖍️ Free unlimited 2D mock-ups\n📦 Production timing is confirmed for each order; we are committed to on-time delivery.\n\nMessage us to discuss a style for your boutique.\n#ShimmeryTaffeta #ClassicGirlsDress #ElegantKidswear #BoutiqueKidswear #CustomKidswear"
+    },
+    {
+      "angle": "Chi tiết thiết kế",
+      "caption": "🤍 A CLOSER LOOK AT TIMELESS CHARM\n\nA softly shimmering champagne fabric, puff sleeves, a Peter Pan collar, pearl buttons and little bows come together in this elegant girls' dress. No embroidery—just the design details featured in the original style.\n\n🎀 Custom manufacturing for children's clothing brands\n🧵 MOQ 15 pcs/style\n🖍️ Free unlimited 2D mock-ups\n📦 Production timing is discussed for each order, with a commitment to on-time delivery.\n\nMessage us to discuss your custom production needs.\n#GirlsPartyDress #ShimmeryTaffeta #ClassicGirlsDress #BoutiqueWholesale #KEmbroidery"
+    },
+    {
+      "angle": "Đồng hành sản xuất cho boutique",
+      "caption": "🎀 BUILD A COLLECTION WITH YOUR OWN STYLE\n\nFrom an unembroidered champagne taffeta dress to beautifully embroidered pieces, K-Embroidery offers custom manufacturing for boutiques and children's clothing brands. This design pairs a classic collar and pearl buttons with a soft shimmer and sweet bows.\n\n🧵 MOQ 15 pcs/style\n🖍️ Free unlimited 2D mock-ups\n📦 Production timing is confirmed for each order; on-time delivery is our commitment.\n\nMessage us to talk about a custom style for your collection.\n#CustomKidswear #BoutiqueKidswear #ChildrenClothingManufacturer #ElegantKidswear #KEmbroidery"
+    }
+  ],
+  "notes": "image_link trong inbox để trống nên giữ nguyên. Mô tả chất liệu, màu sắc và chi tiết váy lấy từ source_caption; MOQ, mock-up và hình thức sản xuất lấy từ docs/brand-facts.md. Không nêu số ngày sản xuất hoặc phí vận chuyển."
+}
