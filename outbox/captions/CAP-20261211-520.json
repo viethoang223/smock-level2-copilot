@@ -1,0 +1,23 @@
+{
+  "task_id": "CAP-20261211-520",
+  "kind": "caption",
+  "source_code": "K297",
+  "sheet_row": 2,
+  "image_link": "",
+  "type": "wall",
+  "variants": [
+    {
+      "angle": "Hand-smocking and embroidery",
+      "caption": "Classic smocking, crafted by hand ✨\nHand-smocked details and hand embroidery give children's dresses a considered, timeless look. Make the design your own with details tailored to your brand.\n✨ Hand smocking & hand embroidery\n🪡 Custom designs and private labels\n📦 MOQ 15 pcs/style\n🎨 Free 2D mock-ups, as many as you need\n🗓️ Production timing discussed per order; committed to on-time delivery\nMessage us to discuss your next wholesale collection.\n#HandSmocked #HandEmbroidery #Kidswear #BoutiqueStyle #Wholesale"
+    },
+    {
+      "angle": "Custom boutique designs",
+      "caption": "A signature look for your boutique 🌸\nFrom geometric smocking to floral embroidery, choose details that reflect your brand. K-Embroidery works with boutique owners to bring custom children's wear ideas to life.\n🧵 Hand-smocked and hand-embroidered styles\n🏷️ Custom designs & private labels\n📦 MOQ 15 pcs/style\n🎨 Free 2D mock-ups, with unlimited requests\n🗓️ Discuss production timing per order; we are committed to on-time delivery\nSend us a message to talk through your design.\n#BoutiqueKidswear #SmockedDress #CustomDesign #HandmadeDetails #WholesaleFashion"
+    },
+    {
+      "angle": "Wholesale planning and service",
+      "caption": "Plan your next collection with confidence 🤍\nCreate children's smock styles around your boutique's direction, with hand-finished embroidery and custom details. We can discuss production timing for your order and are committed to delivering on time.\n📦 Wholesale MOQ: 15 pcs/style\n🎨 Free 2D mock-ups, available as many times as needed\n🪡 Hand smocking & hand embroidery\n🏷️ Custom designs and private labels\nMessage us to discuss wholesale and production details.\n#SmockedStyle #KidsBoutique #HandEmbroidery #PrivateLabel #WholesaleKidswear"
+    }
+  ],
+  "notes": "Đã giữ nguyên task_id, source_code, sheet_row, image_link và type từ inbox. Nội dung dựa trên source_caption và brand-facts; không nêu con số thời gian sản xuất vì nguồn không cung cấp, mời trao đổi theo từng đơn hàng."
+}
